@@ -58,17 +58,19 @@ public class Cuenta {
 
     //Metodo Retirar
 
-    public double retirar(int Ingreso) {
-        return (Ingreso - this.saldo);
+    public double retirar(int ingreso) {
+        return (ingreso - this.saldo);
     }
 
     //Metodo Extraer
-    public double extraer(double saldo) {
-        return (this.saldo*0.20);
+    public double extraer() {
+        double porcentaje = this.saldo * 0.20;
+        this.saldo -= porcentaje;
+        return this.saldo;
     }
     //Metodo Consultar Saldo
-    public double saldo(double saldo) {
-        return (this.saldo);
+    public double saldo() {
+        return this.saldo;
     }
     //Metodo Consultar Datos
     public String datos(){
